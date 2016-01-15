@@ -143,9 +143,9 @@ not be of any help if there are multiple activities accessing `DisplayActivity`.
  in compile time. This is a very good solution to the problem but increases the trivial code that needs
  to be written.
 
-### [https://github.com/workarounds/bundler](Bundler) to reduce the broiler plate
+### [Bundler](https://github.com/workarounds/bundler) to reduce the broiler plate
 
-[https://github.com/workarounds/bundler](Bundler) is an annotation processor that aims to generate
+[Bundler](https://github.com/workarounds/bundler) is an annotation processor that aims to generate
 this trivial code for you. Using bundler the `DisplayActivity` will change to:
 
 ```java
@@ -200,8 +200,8 @@ The objective of the library is to help make type safe ways to start and create 
 fragments a breeze (as easy as defining annotated fields). Reviews of the API, comments and suggestions on
 how to make it better, help with docs, testing and any sort of PRs in general are welcome. We're currently
 using this library in this app:
-[https://play.google.com/apps/publish/?dev_acc=04786613567846403539#MarketListingPlace:p=in.workarounds.define](Define)
-and this library (Portal)[https://github.com/workarounds/portal].
+[Define](https://play.google.com/apps/publish/?dev_acc=04786613567846403539#MarketListingPlace:p=in.workarounds.define)
+and this library [Portal](https://github.com/workarounds/portal).
 
 Please create issues or comment on this reddit thread for suggestions:
-[](reddit post)
+[reddit post]()
